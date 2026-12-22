@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>raxtrack-scheduler</title>
+<style>
+  :root { --bg:#0B0B0B; --surface:#151517; --border:#26262A; --text:#F3F0E8; --muted:#A29E94; --gold:#FFC21A; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 -apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:48px 16px 80px; }
+  h1 { font-size:34px; line-height:1.15; margin:0 0 8px; letter-spacing:-0.5px; }
+  h2 { font-size:20px; margin:36px 0 8px; }
+  p, li { color:var(--muted); }
+  strong { color:var(--text); }
+  a { color:var(--gold); }
+  .brand { color:var(--gold); font-weight:800; letter-spacing:2px; text-transform:uppercase; font-size:13px; }
+  .card { background:var(--surface); border:1px solid var(--border); border-radius:18px; padding:20px; margin-top:20px; }
+  nav { margin-top:40px; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body><main>
+<div class="brand">RaxTrack</div>
+<h1>raxtrack-scheduler</h1>
+<p>A private desktop tool (Python) that uploads and schedules videos on the owner's own two YouTube channels: <a href="https://www.youtube.com/channel/UC_haSav7nUKxBWuw7_aeRDQ">RaxTrack : Gym Workout Log</a> and <a href="https://www.youtube.com/channel/UCwglm22funQTL4qxYuDBezw">Ayrax Builds</a>.</p>
+<div class="card">
+<p><strong>How it works</strong></p>
+<ul>
+<li>The owner writes one schedule file per week: date, time, channel, video file, title, description, thumbnail, subtitles.</li>
+<li>The tool checks the week first (files exist, titles under 100 characters, times in the future, right channel).</li>
+<li>It uploads each video with the YouTube Data API (videos.insert as private with a scheduled publish time, thumbnails.set, captions.insert) and reads back the status (videos.list).</li>
+</ul>
+</div>
+<div class="card">
+<p><strong>Who can use it</strong></p>
+<p>Only the channel owner, on their own computer. It is not public, not sold, and has no other users or accounts.</p>
+</div>
+<p>Uses YouTube API Services. <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+<nav><a href="scheduler-privacy.html">Privacy Policy</a> · <a href="scheduler-terms.html">Terms of Service</a> · <a href="index.html">RaxTrack</a></nav>
+</main></body>
+</html>
